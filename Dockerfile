@@ -1,10 +1,8 @@
 FROM alpine:latest
 
-MAINTAINER Pradyumna Paranjape "pradyparanjpe@rediffmail.com"
+LABEL maintainer="Pradyumna Paranjape <pradyparanjpe@rediffmail.com>"
 
-RUN echo "nameserver 8.8.8.8" > /etc/resolv.conf \
-    && apk update \
-    && apk add ca-certificates emacs-nox
+RUN apk add --no-cache ca-certificates emacs-nox
 
 WORKDIR /root
 
